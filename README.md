@@ -129,6 +129,7 @@ My DSA solutions
 | [0917-boats-to-save-people](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0917-boats-to-save-people) |
 | [1019-squares-of-a-sorted-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1019-squares-of-a-sorted-array) |
 | [1127-last-stone-weight](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1127-last-stone-weight) |
+| [1352-product-of-the-last-k-numbers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
@@ -244,6 +245,7 @@ My DSA solutions
 | [0232-implement-queue-using-stacks](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0380-insert-delete-getrandom-o1](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0859-design-circular-deque](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0859-design-circular-deque) |
+| [1352-product-of-the-last-k-numbers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Queue
 |  |
 | ------- |
@@ -273,6 +275,7 @@ My DSA solutions
 | [0412-fizz-buzz](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0877-stone-game](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0877-stone-game) |
 | [0909-stone-game](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0909-stone-game) |
+| [1352-product-of-the-last-k-numbers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2235-add-two-integers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2235-add-two-integers) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
@@ -361,6 +364,7 @@ My DSA solutions
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [1352-product-of-the-last-k-numbers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1603-running-sum-of-1d-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1603-running-sum-of-1d-array) |
@@ -445,4 +449,8 @@ My DSA solutions
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
