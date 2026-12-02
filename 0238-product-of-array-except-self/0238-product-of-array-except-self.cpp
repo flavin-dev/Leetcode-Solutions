@@ -1,20 +1,31 @@
 class Solution {
 public:
     vector<int> productExceptSelf(vector<int>& nums) {
-        if(nums.empty()) return {};
-        int N=nums.size();
-        vector<int>pre(N),post(N),ans(N);
-        pre[0]=1;
-        post[N-1]=1;
-        for(int i=1;i<N;i++){
-            pre[i]=pre[i-1]*nums[i-1];
+        long maxi=1;
+        int zcnt=0;
+        for(int i=0;i<nums.size();i++){
+            if(nums[i]==0)
+            zcnt++;
+            else
+            maxi*=nums[i];
         }
-        for(int i=N-2;i>=0;i--){
-            post[i]=post[i+1]*nums[i+1];
+        vector<int>res(nums.size());
+        for(int i=0;i<nums.size();i++){
+            if(zcnt>1){
+                res[i]=0;
+            }
+            else if(zcnt==1){
+                if(nums[i]==0){
+                    res[i]=maxi;
+                }
+                else{
+                    res[i]=0;
+                }
+            }
+            else{
+                res[i]=maxi/nums[i];
+            }
         }
-        for(int i=0;i<N;i++){
-            ans[i]=pre[i]*post[i];
-        }
-        return ans;
+        return res;
     }
 };
