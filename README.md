@@ -135,6 +135,7 @@ My DSA solutions
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [1603-running-sum-of-1d-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1603-running-sum-of-1d-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1927-maximum-ascending-subarray-sum](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1927-maximum-ascending-subarray-sum) |
@@ -163,6 +164,7 @@ My DSA solutions
 | [0917-boats-to-save-people](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0917-boats-to-save-people) |
 | [1019-squares-of-a-sorted-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1019-squares-of-a-sorted-array) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [3226-minimum-number-game](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3226-minimum-number-game) |
 ## String
 |  |
@@ -198,6 +200,7 @@ My DSA solutions
 | [0605-can-place-flowers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0917-boats-to-save-people](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0917-boats-to-save-people) |
+| [1833-maximum-ice-cream-bars](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -458,4 +461,8 @@ My DSA solutions
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
