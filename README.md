@@ -59,6 +59,7 @@ My DSA solutions
 | [0387-first-unique-character-in-a-string](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
+| [0645-set-mismatch](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [2270-find-all-lonely-numbers-in-the-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2270-find-all-lonely-numbers-in-the-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3324-split-the-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3324-split-the-array) |
@@ -122,6 +123,7 @@ My DSA solutions
 | [0396-rotate-function](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0396-rotate-function) |
 | [0485-max-consecutive-ones](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0605-can-place-flowers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0605-can-place-flowers) |
+| [0645-set-mismatch](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [0695-max-area-of-island](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 | [0739-daily-temperatures](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0792-binary-search](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0792-binary-search) |
@@ -163,6 +165,7 @@ My DSA solutions
 | [0217-contains-duplicate](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0645-set-mismatch](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [0917-boats-to-save-people](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0917-boats-to-save-people) |
 | [1019-squares-of-a-sorted-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1019-squares-of-a-sorted-array) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
@@ -310,6 +313,7 @@ My DSA solutions
 | [0136-single-number](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0342-power-of-four) |
+| [0645-set-mismatch](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2351-first-letter-to-appear-twice](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Combinatorics
