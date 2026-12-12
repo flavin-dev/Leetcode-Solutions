@@ -62,6 +62,7 @@ My DSA solutions
 | [0645-set-mismatch](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0645-set-mismatch) |
 | [2270-find-all-lonely-numbers-in-the-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2270-find-all-lonely-numbers-in-the-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [2965-find-missing-and-repeated-values](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3324-split-the-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3324-split-the-array) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Stack
@@ -146,6 +147,7 @@ My DSA solutions
 | [1927-maximum-ascending-subarray-sum](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1927-maximum-ascending-subarray-sum) |
 | [2058-concatenation-of-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2058-concatenation-of-array) |
 | [2270-find-all-lonely-numbers-in-the-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2270-find-all-lonely-numbers-in-the-array) |
+| [2965-find-missing-and-repeated-values](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3226-minimum-number-game](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3226-minimum-number-game) |
 | [3324-split-the-array](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3324-split-the-array) |
 ## Simulation
@@ -291,6 +293,7 @@ My DSA solutions
 | [1352-product-of-the-last-k-numbers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2235-add-two-integers](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2235-add-two-integers) |
+| [2965-find-missing-and-repeated-values](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/3995-gcd-of-odd-and-even-sums) |
 ## Number Theory
@@ -428,6 +431,7 @@ My DSA solutions
 | [0200-number-of-islands](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0695-max-area-of-island](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
+| [2965-find-missing-and-repeated-values](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Counting
 |  |
 | ------- |
