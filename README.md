@@ -481,4 +481,8 @@ My DSA solutions
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/1833-maximum-ice-cream-bars) |
+## Database
+|  |
+| ------- |
+| [0619-biggest-single-number](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0619-biggest-single-number) |
 <!---LeetCode Topics End-->
