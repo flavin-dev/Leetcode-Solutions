@@ -234,6 +234,7 @@ My DSA solutions
 | [0104-maximum-depth-of-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0695-max-area-of-island) |
 ## Breadth-First Search
@@ -376,6 +377,7 @@ My DSA solutions
 | [0102-binary-tree-level-order-traversal](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -383,6 +385,7 @@ My DSA solutions
 | [0102-binary-tree-level-order-traversal](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Memoization
 |  |
 | ------- |
@@ -496,4 +499,8 @@ My DSA solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/flavin-dev/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
