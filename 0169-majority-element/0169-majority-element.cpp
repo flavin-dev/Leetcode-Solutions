@@ -1,17 +1,23 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        int N=nums.size();
-        unordered_map<int,int>mp;
-        int maxi=INT_MIN,maxnum=INT_MIN;
-        for(int i=0;i<N;i++){
-            mp[nums[i]]++;
-            if(mp[nums[i]]>maxi){
-                maxnum=nums[i];
-                maxi=mp[nums[i]];
+        int num=nums[0];
+        int cnt=1;
+        for(int i=1;i<nums.size();i++){
+            if(cnt==0){
+                num=nums[i];
+                cnt=1;
+                continue;
             }
+            if(nums[i]==num){
+                cnt++;
 
+            }
+            
+            else{
+                cnt--;
+            }
         }
-        return maxnum;
+        return num;
     }
 };
